@@ -7,13 +7,15 @@ This project implements standard roles for System Administrators and Students.
 ## Demo / Presentation
 <img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/d51ab000-a511-4c58-a771-52cc567f0d5f" />
 
-<img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/f741ea35-bae9-4055-be4a-ef8716217dbc" />
+<img width="1120" height="818" alt="image" src="https://github.com/user-attachments/assets/a7e19ff1-9291-41a6-a0c9-dd11359949af" />
+
 
 # add notice 
-<img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/3874d7ec-dc5a-4f65-85d6-b7b1a918e1ad" />
+<img width="311" height="559" alt="image" src="https://github.com/user-attachments/assets/2e8d0f11-aeaa-4ecf-8648-b4c30a6d29ee" />
+
 
 # user feed
-<img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/b18a0abe-406c-4e04-8c3f-2fb8e0408843" />
+<img width="1600" height="744" alt="image" src="https://github.com/user-attachments/assets/78d1dd97-c8f9-430e-b3ff-aaba476b6e4d" />
 
 
 
