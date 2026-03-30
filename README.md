@@ -5,7 +5,19 @@ A next-generation digital notice board system for college campuses. Built using 
 This project implements standard roles for System Administrators and Students.
 
 ## Demo / Presentation
-*(Add demo links and screenshots here as required by the judge)*
+<img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/d51ab000-a511-4c58-a771-52cc567f0d5f" />
+
+<img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/f741ea35-bae9-4055-be4a-ef8716217dbc" />
+
+# add notice 
+<img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/3874d7ec-dc5a-4f65-85d6-b7b1a918e1ad" />
+
+# user feed
+<img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/b18a0abe-406c-4e04-8c3f-2fb8e0408843" />
+
+
+
+
 
 ## Technology Stack
 - **Frontend**: React (Vite)
