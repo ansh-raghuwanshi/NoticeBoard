@@ -5,6 +5,7 @@ A next-generation digital notice board system for college campuses. Built using 
 This project implements standard roles for System Administrators and Students.
 
 ## Demo / Presentation
+demo link-> https://notice-board-kappa.vercel.app/
 <img width="1217" height="795" alt="image" src="https://github.com/user-attachments/assets/d51ab000-a511-4c58-a771-52cc567f0d5f" />
 
 <img width="1120" height="818" alt="image" src="https://github.com/user-attachments/assets/a7e19ff1-9291-41a6-a0c9-dd11359949af" />
